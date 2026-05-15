@@ -1,0 +1,16 @@
+com\biblioteca\config\DataLoader.class
+com\biblioteca\repository\LivroRepository.class
+com\biblioteca\controller\RootController.class
+com\biblioteca\exception\GlobalExceptionHandler.class
+com\biblioteca\controller\LivroController$ErrorResponse.class
+com\biblioteca\dto\CategoriaDTO.class
+com\biblioteca\repository\CategoriaRepository.class
+com\biblioteca\controller\CategoriaController.class
+com\biblioteca\controller\CategoriaController$ErrorResponse.class
+com\biblioteca\model\Livro.class
+com\biblioteca\service\CategoriaService.class
+com\biblioteca\service\LivroService.class
+com\biblioteca\model\Categoria.class
+com\biblioteca\controller\LivroController.class
+com\biblioteca\dto\LivroDTO.class
+com\biblioteca\BibliotecaApiApplication.class

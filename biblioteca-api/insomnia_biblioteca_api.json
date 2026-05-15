@@ -1,0 +1,170 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-05-14T00:00:00.000Z",
+  "__export_source": "insomnia.desktop.app:v2023.5.8",
+  "resources": [
+    {
+      "_id": "wrk_biblioteca_api",
+      "_type": "workspace",
+      "name": "Biblioteca API",
+      "description": "Sistema de Gerenciamento de Biblioteca - Trabalho Prático"
+    },
+    {
+      "_id": "env_base",
+      "_type": "environment",
+      "parentId": "wrk_biblioteca_api",
+      "name": "Base Environment",
+      "data": {
+        "base_url": "http://localhost:8080"
+      }
+    },
+    {
+      "_id": "fld_categorias",
+      "_type": "request_group",
+      "parentId": "wrk_biblioteca_api",
+      "name": "📁 Categorias"
+    },
+    {
+      "_id": "fld_livros",
+      "_type": "request_group",
+      "parentId": "wrk_biblioteca_api",
+      "name": "📚 Livros"
+    },
+    {
+      "_id": "fld_buscas",
+      "_type": "request_group",
+      "parentId": "wrk_biblioteca_api",
+      "name": "🔍 Buscas de Livros"
+    },
+
+    {
+      "_id": "req_01_salvar_categoria",
+      "_type": "request",
+      "parentId": "fld_categorias",
+      "name": "01 - Salvar Categoria",
+      "method": "POST",
+      "url": "{{ _.base_url }}/api/categorias",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nome\": \"Biografia\"\n}"
+      }
+    },
+    {
+      "_id": "req_02_listar_categorias",
+      "_type": "request",
+      "parentId": "fld_categorias",
+      "name": "02 - Listar Todas as Categorias",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/categorias",
+      "headers": []
+    },
+    {
+      "_id": "req_03_buscar_categoria_id",
+      "_type": "request",
+      "parentId": "fld_categorias",
+      "name": "03 - Buscar Categoria por ID",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/categorias/1",
+      "headers": []
+    },
+
+    {
+      "_id": "req_04_salvar_livro",
+      "_type": "request",
+      "parentId": "fld_livros",
+      "name": "04 - Salvar Livro",
+      "method": "POST",
+      "url": "{{ _.base_url }}/api/livros",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"Memórias Póstumas de Brás Cubas\",\n  \"isbn\": \"978-85-00-09999-9\",\n  \"categoriaId\": 1\n}"
+      }
+    },
+    {
+      "_id": "req_05_listar_livros",
+      "_type": "request",
+      "parentId": "fld_livros",
+      "name": "05 - Listar Todos os Livros",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/livros",
+      "headers": []
+    },
+    {
+      "_id": "req_06_buscar_livro_id",
+      "_type": "request",
+      "parentId": "fld_livros",
+      "name": "06 - Buscar Livro por ID",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/livros/1",
+      "headers": []
+    },
+
+    {
+      "_id": "req_07_busca_titulo_exato",
+      "_type": "request",
+      "parentId": "fld_buscas",
+      "name": "07 - Busca por Título Exato",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/livros/buscar/titulo?valor=Dom%20Casmurro",
+      "headers": [],
+      "description": "Retorna o livro com título exatamente igual a 'Dom Casmurro'"
+    },
+    {
+      "_id": "req_08_busca_titulo_contem",
+      "_type": "request",
+      "parentId": "fld_buscas",
+      "name": "08 - Busca por Parte do Título (ignora case)",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/livros/buscar/titulo-contem?trecho=dom",
+      "headers": [],
+      "description": "Retorna todos os livros cujo título contenha 'dom' (ignora maiúsculas/minúsculas)"
+    },
+    {
+      "_id": "req_09_busca_categoria",
+      "_type": "request",
+      "parentId": "fld_buscas",
+      "name": "09 - Busca por Categoria (ID da Categoria)",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/livros/buscar/categoria/1",
+      "headers": [],
+      "description": "Retorna todos os livros pertencentes à categoria de ID 1 (Romance)"
+    },
+    {
+      "_id": "req_10_busca_titulo_query_param",
+      "_type": "request",
+      "parentId": "fld_buscas",
+      "name": "10 - Busca via Query Param (?tituloContem=)",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/livros?tituloContem=java",
+      "headers": [],
+      "description": "Alternativa: busca por trecho do título via query param na rota principal"
+    },
+    {
+      "_id": "req_11_busca_via_query_titulo",
+      "_type": "request",
+      "parentId": "fld_buscas",
+      "name": "11 - Busca via Query Param (?titulo=)",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/livros?titulo=Duna",
+      "headers": [],
+      "description": "Alternativa: busca por título exato via query param na rota principal"
+    },
+    {
+      "_id": "req_12_busca_via_query_categoria",
+      "_type": "request",
+      "parentId": "fld_buscas",
+      "name": "12 - Busca via Query Param (?categoriaId=)",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/livros?categoriaId=4",
+      "headers": [],
+      "description": "Alternativa: filtra livros por categoria via query param na rota principal"
+    }
+  ]
+}

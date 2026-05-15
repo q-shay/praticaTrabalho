@@ -1,0 +1,14 @@
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\repository\LivroRepository.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\dto\LivroDTO.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\exception\GlobalExceptionHandler.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\model\Categoria.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\config\DataLoader.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\service\CategoriaService.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\controller\CategoriaController.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\controller\LivroController.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\model\Livro.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\repository\CategoriaRepository.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\service\LivroService.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\BibliotecaApiApplication.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\controller\RootController.java
+C:\Users\Administrator\Downloads\trabalhoPratica\biblioteca-api\src\main\java\com\biblioteca\dto\CategoriaDTO.java
